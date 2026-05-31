@@ -1,0 +1,51 @@
+<section class="user-page">
+  <div class="user-header">
+    <div>
+      <p class="eyebrow">User Database</p>
+      <h1>User Details</h1>
+    </div>
+
+    <button type="button" class="refresh-btn" (click)="getUserList()">
+      Refresh
+    </button>
+    <button type="button" class="refresh-btn" (click)="goToCreateUserComponent()">
+      Create User
+    </button>
+  </div>
+
+  <div class="table-card">
+    <div class="table-summary">
+      <span>Total Users</span>
+      <strong>{{ userList.length }}</strong>
+    </div>
+
+    <div class="message loading" *ngIf="isLoading">Loading users...</div>
+    <div class="message error" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+    <div class="table-wrap" *ngIf="!isLoading && !errorMessage">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>User ID</th>
+            <th>Name</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let user of userList; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ user.id || '-' }}</td>
+            <td>{{ user.name || '-' }}</td>
+            <td>{{ user.email || '-' }}</td>
+          </tr>
+
+          <tr *ngIf="userList.length === 0">
+            <td colspan="4" class="empty-state">Abhi koi user data available nahi hai.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

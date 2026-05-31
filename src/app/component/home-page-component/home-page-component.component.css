@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  body {
+    background: #f4f6fb;
+    margin: 0;
+    padding: 30px;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: auto;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+  }
+
+  .badge {
+    float: right;
+    background: #5b5bf7;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+
+  /* Card */
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+  }
+
+  .card h3 {
+    margin-top: 0;
+    color: #444;
+  }
+
+  /* Inputs */
+  .form-control {
+   width: 90%;
+    padding: 10px;
+    border: 1px solid #dcdcdc;
+    border-radius: 22px;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+
+  .form-control:focus {
+    outline: none;
+    border-color: #5b5bf7;
+    box-shadow: 0 0 0 2px rgba(91,91,247,0.15);
+  }
+
+  /* Buttons */
+  .btn {
+    width: 30%;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 6px;
+    align-self: flex-end;
+  }
+
+  .btn-primary {
+    background: #5b5bf7;
+    color: white;
+  }
+
+  .btn-secondary {
+    background: #e5e7eb;
+  }
+
+  .btn-edit {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .btn-delete {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+
+  thead {
+    background: #5b5bf7;
+    color: white;
+  }
+
+  th, td {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  tbody tr {
+    background: white;
+    border-bottom: 1px solid #eee;
+  }
+
+  tbody tr:hover {
+    background: #f9fafb;
+  }
+
+
+
+
+
+.results {
+  display: grid;
+  column-gap: 14px;
+  row-gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 400px));
+  margin-top: 50px;
+  justify-content: space-around;
+}
+input[type="text"] {
+  border: solid 1px var(--primary-color);
+  padding: 10px;
+  border-radius: 8px;
+  margin-right: 4px;
+  display: inline-block;
+  width: 30%;
+}
+button {
+  padding: 10px;
+  border: solid 1px var(--primary-color);
+  background: var(--primary-color);
+  color: white;
+  border-radius: 8px;
+}
+@media (min-width: 500px) and (max-width: 768px) {
+  .results {
+      grid-template-columns: repeat(2, 1fr);
+  }
+  input[type="text"] {
+      width: 70%;
+  }   
+}
+@media (max-width: 499px) {
+  .results {
+      grid-template-columns: 1fr;
+  }    
+}

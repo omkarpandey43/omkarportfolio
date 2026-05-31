@@ -1,0 +1,61 @@
+<!-- <body> -->
+<div class="container">
+  <h1>
+  Question Answer
+  <span class="badge">{{ userList.length }} Users</span>
+</h1>
+
+  <!-- Edit User Card -->
+  <div class="card">
+    <h3>Add</h3>
+    <textarea type="text" name="name" class="form-control" placeholder="Question" value="Dr123"
+      [(ngModel)]="userDeatails.name"></textarea>
+    <textarea type="email" name="email" class="form-control" placeholder="Answer" 
+      [(ngModel)]="userDeatails.email" ></textarea>
+
+    <button class="btn btn-primary" (click)="SaveUserDetails(userDeatails)">Save</button>
+    <!-- <button class="btn btn-secondary">Cancel</button> -->
+  </div>
+
+  <!-- Table -->
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>NAME</th>
+          <th>EMAIL</th>
+          <th>ACTIONS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let user of userList; let i = index">
+          <td>{{ i + 1 }}</td> 
+          <td>{{ user.id }}</td>
+          <td>{{ user.name }}</td>
+          <td>
+            <button class="btn btn-edit" (click)="gotopadhlo()"> View</button>
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<!-- </body> -->
+
+
+<!-- ye routing ka proper code hai isko chek karna hai to kar sakte hia  -->
+<!-- <section>
+  <form>
+    <input type="text" placeholder="Filter by city homecomponent" />
+    <button class="primary" type="button">Search</button>
+  </form>
+</section>
+
+<button (click)="ok()">go to create-answer page</button> -->
+
+
+
+<!-- <router-outlet></router-outlet> -->

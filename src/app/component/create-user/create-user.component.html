@@ -1,0 +1,38 @@
+<div class="create-user-page">
+  <div class="form-panel">
+    <div class="form-header">
+      <h2>Create User</h2>
+      <button type="button" class="secondary-btn" (click)="goToUserList()">User List</button>
+    </div>
+
+    <form #userForm="ngForm" (ngSubmit)="saveUser()" class="user-form">
+      <label for="name">Name</label>
+      <input
+        id="name"
+        name="name"
+        type="text"
+        placeholder="Enter name"
+        required
+        [(ngModel)]="userDetails.name"
+      />
+
+      <label for="email">Email</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="Enter email"
+        required
+        email
+        [(ngModel)]="userDetails.email"
+      />
+
+      <p class="success-message" *ngIf="successMessage">{{ successMessage }}</p>
+      <p class="error-message" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+      <button type="submit" class="primary-btn" [disabled]="isSaving || userForm.invalid">
+        {{ isSaving ? 'Saving...' : 'Save User' }}
+      </button>
+    </form>
+  </div>
+</div>

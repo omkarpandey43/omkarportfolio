@@ -1,0 +1,88 @@
+<header class="navbar">
+  <div class="logo">
+    <h2>Omkar <span class="sub-logo">STORE</span></h2>
+  </div>
+  
+  <nav class="nav-links" [class.active]="isMenuOpen">
+    <a href="#" (click)="closeMenu()">Industry</a>
+    <a href="#" (click)="closeMenu()">Solutions</a>
+    <a href="#" (click)="closeMenu()">Portfolio</a>
+    <a href="#" (click)="closeMenu()">Insights</a>
+    <a href="#" (click)="closeMenu()">About Us</a>
+    <a href="#" (click)="closeMenu()">Contact Us</a>
+  </nav>
+  
+  <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle Navigation">
+    {{ isMenuOpen ? '✕' : '☰' }}
+  </button>
+</header>
+
+<section class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="marquee-wrapper" aria-label="Scrolling project highlights">
+      <div class="marquee-track">
+        <span>Omkar Pandey • Java Full Stack Developer • AI-ready data center & fiber network solutions • Web, Cloud & AI portfolio deliveries •</span>
+        <span>Omkar Pandey • Java Full Stack Developer • AI-ready data center & fiber network solutions • Web, Cloud & AI portfolio deliveries •</span>
+      </div>
+    </div>
+    <!-- <h1>I Am Omkar Pandey Java Full Stack Developer</h1> -->
+    
+    <!-- <p>Architecting the backbone for the AI era with scalable data center and fiber connectivity network solutions.</p> -->
+    <button class="btn-primary" (click)="scrollToFeatures(featuresSection)">Explore Work</button>
+  </div>
+</section>
+
+<section class="features-container" #featuresSection>
+  <h2 class="section-title">Innovative Solutions</h2>
+  
+  <div class="grid-layout">
+    <!-- <div class="card">
+      <h3>Omkar Pandey</h3>
+      <p>Implementation Name</p>
+      <a href="#" class="read-more">Read More →</a>
+    </div>
+    <div class="card">
+      <h3>Omkar Pandey</h3>
+      <p>Implementation Name</p>
+      <a href="#" class="read-more">Read More →</a>
+    </div> -->
+    <div class="card">
+      <h3>Omkar Pandey</h3>
+      <p>Implementation Name</p>
+      <a href="#" class="read-more" (click)="goToUserComponent($event)">Read More →</a>
+    </div>
+  </div>
+</section>
+
+<!-- <section class="showcase-container">
+  <div class="showcase-grid">
+    
+    <div class="showcase-card">
+      <div class="card-image-wrapper">
+        <img src="https://www.instagram.com/p/C55N9hzOPl0/?img_index=1" alt="Our Solutions">
+      </div>
+      <div class="card-body">
+        <h3 class="card-heading">Our Solutions</h3>
+        <p class="card-text">Build digital infrastructure from street to cloud</p>
+        <a href="#" class="know-more-btn">
+          Know More <span class="arrow">›</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="showcase-card">
+      <div class="card-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=600" alt="Data Centers">
+      </div>
+      <div class="card-body">
+        <h3 class="card-heading">Data Centers</h3>
+        <p class="card-text">Architecting the Backbone for the AI Era: Scalable Data Centre Solutions</p>
+        <a href="#" class="know-more-btn">
+          Know More <span class="arrow">›</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section> -->
